@@ -1,0 +1,4 @@
+interface:
+  display_name: "888 抖音自动剪辑封面"
+  short_description: "从真实切片抽帧，按已确认的海报、水墨和现场手写风格制作封面"
+  default_prompt: "用 $clip-cover 给这条抖音切片做封面，沿用我确认过的风格。"
